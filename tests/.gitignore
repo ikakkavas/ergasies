@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Data files
+data/source/*
+!data/source/.gitkeep
+
+data/warehouse/*
+!data/warehouse/.gitkeep
+
+# Database backups
+*.dump
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db

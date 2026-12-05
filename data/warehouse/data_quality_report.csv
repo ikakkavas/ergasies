@@ -1,0 +1,20 @@
+Column,Missing Values,Data Type
+id,0,int64
+name,0,str
+host_id,0,int64
+host_profile_id,0,int64
+host_name,0,str
+neighbourhood,0,str
+latitude,0,float64
+longitude,0,float64
+room_type,0,str
+price,920,float64
+minimum_nights,0,int64
+number_of_reviews,0,int64
+last_review,1985,datetime64[us]
+reviews_per_month,1985,float64
+calculated_host_listings_count,0,int64
+availability_365,0,int64
+number_of_reviews_ltm,0,int64
+license,511,str
+price_outlier,0,bool
